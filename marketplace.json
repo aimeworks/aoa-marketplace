@@ -1,0 +1,16 @@
+{
+  "plugins": [
+    {
+      "id": "demo-host-plugin",
+      "publisher": "aimeworks",
+      "version": "1.0.0",
+      "name": "Demo Host Plugin",
+      "description": "本地演示 Host 插件（支持非敏感配置同步与本地 0600 密钥隔离）",
+      "category": "workflow",
+      "recommendedScope": "personal",
+      "sourceUrl": "https://github.com/aimeworks/aoa-marketplace/releases/download/demo-host-plugin-v1.0.0/demo-host-plugin-1.0.0.zip",
+      "sha256": "321075b1a010d7a0e134135176adeb1328cae070ffc0b164e48039435d46a45f",
+      "capabilities": []
+    }
+  ]
+}

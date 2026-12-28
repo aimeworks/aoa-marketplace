@@ -1,0 +1,27 @@
+{
+  "id": "demo-host-plugin",
+  "name": "Demo Host Plugin",
+  "version": "1.0.0",
+  "description": "本地演示 Host 插件（支持非敏感配置同步与本地 0600 密钥隔离）",
+  "enabledByDefault": true,
+  "configSchema": {
+    "type": "object",
+    "properties": {
+      "greeting": {
+        "type": "string",
+        "title": "问候语",
+        "default": "Hello from AOA Desktop"
+      },
+      "autoSync": {
+        "type": "boolean",
+        "title": "自动同步状态",
+        "default": true
+      },
+      "apiToken": {
+        "type": "string",
+        "title": "本地 API Token",
+        "x-secret": true
+      }
+    }
+  }
+}
