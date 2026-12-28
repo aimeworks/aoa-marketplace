@@ -11,6 +11,54 @@
       "sourceUrl": "https://github.com/aimeworks/aoa-marketplace/releases/download/demo-host-plugin-v1.0.0/demo-host-plugin-1.0.0.zip",
       "sha256": "321075b1a010d7a0e134135176adeb1328cae070ffc0b164e48039435d46a45f",
       "capabilities": []
+    },
+    {
+      "id": "session-projects",
+      "publisher": "aimeworks",
+      "version": "1.0.0",
+      "name": "会话项目",
+      "description": "将私聊和本地 Agent 会话按项目整理",
+      "category": "workflow",
+      "recommendedScope": "personal",
+      "sourceUrl": "https://github.com/aimeworks/aoa-marketplace/releases/download/session-projects-v1.0.0/session-projects-1.0.0.zip",
+      "sha256": "94c4f44764abe1caf177274aaa4317cdf1873a91e2273c5465aabfee48306aa0",
+      "capabilities": []
+    },
+    {
+      "id": "scheduled-tasks",
+      "publisher": "aimeworks",
+      "version": "1.0.0",
+      "name": "定时任务",
+      "description": "查看、修改和删除助理创建的定时任务",
+      "category": "workflow",
+      "recommendedScope": "personal",
+      "sourceUrl": "https://github.com/aimeworks/aoa-marketplace/releases/download/scheduled-tasks-v1.0.0/scheduled-tasks-1.0.0.zip",
+      "sha256": "6f9904292f30524dc3edad14c957815a011e9d30f068f60dda0f338faba87204",
+      "capabilities": []
+    },
+    {
+      "id": "full-view",
+      "publisher": "aimeworks",
+      "version": "1.0.0",
+      "name": "完整视图",
+      "description": "在侧栏按渠道列出全部会话，可随时切换回轻量模式",
+      "category": "workflow",
+      "recommendedScope": "personal",
+      "sourceUrl": "https://github.com/aimeworks/aoa-marketplace/releases/download/full-view-v1.0.0/full-view-1.0.0.zip",
+      "sha256": "b0cfbd51a57f7c6a6517e05d7b35a8b8b60d604e1072bca562f67d9d3c882733",
+      "capabilities": []
+    },
+    {
+      "id": "point-and-chat",
+      "publisher": "aimeworks",
+      "version": "1.0.0",
+      "name": "Point & Chat",
+      "description": "按快捷键圈选屏幕上的内容，就地向助理提问",
+      "category": "workflow",
+      "recommendedScope": "personal",
+      "sourceUrl": "https://github.com/aimeworks/aoa-marketplace/releases/download/point-and-chat-v1.0.0/point-and-chat-1.0.0.zip",
+      "sha256": "42e93e3efda81944248d3497a3ad0120f88b31fdbe4461d375e67eefa8ec2fb7",
+      "capabilities": []
     }
   ]
 }
