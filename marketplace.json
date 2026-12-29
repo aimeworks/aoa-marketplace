@@ -62,6 +62,21 @@
       "sourceUrl": "https://github.com/aimeworks/aoa-marketplace/releases/download/point-and-chat-v1.0.1/point-and-chat-1.0.1.zip",
       "sha256": "30d8e35bfefdff3532878b8553fede33c5b0fcc797bbe1bd956009a02c88f914",
       "capabilities": []
+    },
+    {
+      "id": "drive-my-desk",
+      "publisher": "aimeworks",
+      "version": "0.3.0",
+      "name": "DriveMyDesk",
+      "description": "托管无头 DriveMyDesk 运行时，支持后台 macOS 桌面操控、内置交互浏览器舞台与系统浏览器控制",
+      "localizedDescriptions": {
+        "en": "Managed headless DriveMyDesk runtime for background macOS desktop automation, embedded interactive browser stage, and system browser control."
+      },
+      "category": "workflow",
+      "recommendedScope": "personal",
+      "sourceUrl": "https://github.com/aimeworks/aoa-marketplace/releases/download/drive-my-desk-v0.3.0/drive-my-desk-0.3.0.zip",
+      "sha256": "2016c009b68837af674e16fff0816f7ef562e36c06df09d31262d54df3e5c1ce",
+      "capabilities": []
     }
   ]
 }
