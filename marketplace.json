@@ -49,24 +49,6 @@
       "capabilities": []
     },
     {
-      "id": "full-view",
-      "publisher": "aimeworks",
-      "version": "1.0.1",
-      "name": "完整视图",
-      "description": "在侧栏按渠道列出全部会话，可随时切换回轻量模式",
-      "localizedNames": {
-        "en": "Full view"
-      },
-      "localizedDescriptions": {
-        "en": "Lists all conversations by channel in the sidebar. Switch back anytime."
-      },
-      "category": "workflow",
-      "recommendedScope": "personal",
-      "sourceUrl": "https://github.com/aimeworks/aoa-marketplace/releases/download/full-view-v1.0.1/full-view-1.0.1.zip",
-      "sha256": "4837e47fb1a8bc7848f8d29d7a84282066a43ca15461997f728ef5102fe9ad1b",
-      "capabilities": []
-    },
-    {
       "id": "point-and-chat",
       "publisher": "aimeworks",
       "version": "1.0.1",
